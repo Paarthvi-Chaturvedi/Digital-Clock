@@ -4,9 +4,9 @@ A simple digital clock built with HTML, CSS, and JavaScript that displays the cu
 
 ## Features
 
-- Real-time time updates
+- Real-time updates
 - Clean and responsive design
-- Easy to use interface
+- Easy-to-use interface
 - Lightweight and fast
 
 ## Technologies Used
@@ -39,3 +39,5 @@ A simple digital clock built with HTML, CSS, and JavaScript that displays the cu
 - Support 12-hour and 24-hour formats
 - Add dark/light mode
 - Display different time zones
+
+<img width="827" height="590" alt="clcok ui" src="https://github.com/user-attachments/assets/0a8e182d-bf65-4e25-b26c-121867098b00" />
